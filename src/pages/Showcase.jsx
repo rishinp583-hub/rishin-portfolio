@@ -11,6 +11,9 @@ import bride from '../assets/bride.jpg';
 import fasion from '../assets/fasion.jpg';
 import valakapp from '../assets/valakapp.jpg';
 import manasa2 from '../assets/manasa2.jpg';
+import potraite from '../assets/potraite.jpg';
+import potrate2 from '../assets/potrate2.jpg';
+import brideToBe from '../assets/bride_to_be.jpg';
 
 const Showcase = () => {
   const galleryRef = useRef(null);
@@ -39,20 +42,15 @@ const Showcase = () => {
     { title: 'Valakappu Ceremony', img: valakapp, category: 'Videography', specs: 'Sony FX3 | 35mm GM', software: 'DaVinci Resolve', desc: 'Cinematic coverage of traditional ceremonies highlighting vibrant colors and emotions.' },
     { title: 'Manasa Studio Session', img: manasa2, category: 'Photography', specs: 'Sony A7IV | 85mm GM', software: 'Lightroom CC', desc: 'Creative studio lighting setup showcasing moody contrast and sharp details.' },
     
-    { title: 'Anagha Editorial Portrait', img: anagha, category: 'Photography', specs: 'Sony A7IV | 50mm f/1.2', software: 'Lightroom CC', desc: 'Vogue-style portrait session focusing on clean studio backdrop lighting grids.' },
-    { title: 'Manasa Evening Motion', img: manasa, category: 'Videography', specs: 'Sony A7SIII | 24-70mm GM', software: 'DaVinci Resolve', desc: 'Slow motion ambient film studying local outdoor spaces under dusk sky.' },
-    { title: 'Pre-Wed Highlight Grade', img: preWed, category: 'Editing', specs: 'DaVinci Resolve Color Grade', software: 'DaVinci Resolve', desc: 'Advanced color grading spec highlighting rich green backdrops and warm skin tones.' },
+    { title: 'Elegant Portrait', img: potraite, category: 'Photography', specs: 'Sony A7IV | 50mm f/1.2', software: 'Lightroom CC', desc: 'Stunning close-up capturing elegant expression and perfect studio lighting.' },
+    { title: 'Classic Portraiture', img: potrate2, category: 'Photography', specs: 'Sony A7R V | 85mm GM', software: 'Photoshop CC', desc: 'Creative framing with beautiful depth of field and color contrast.' },
+    { title: 'Bride To Be', img: brideToBe, category: 'Photography', specs: 'Sony A7IV | 70-200mm GM', software: 'Lightroom CC', desc: 'Pre-wedding bridal showcase highlighting joyous emotions and fine details.' },
     { title: 'Siyara Golden Gaze', img: siyara, category: 'Photography', specs: 'Sony A7IV | 85mm f/1.4', software: 'Photoshop CC', desc: 'Close-up dynamic gaze portrait focused on sharp contrast and eye reflection details.' },
     
     { title: 'Bridal Close-Up', img: bride, category: 'Photography', specs: 'Sony A7R V | 85mm f/1.4', software: 'Photoshop CC', desc: 'Intimate bridal portrait featuring sharp focus and rich colors.' },
     { title: 'High-Fashion Motion', img: fasion, category: 'Videography', specs: 'Sony FX3 | 50mm f/1.2', software: 'DaVinci Resolve', desc: 'Editorial video highlighting movement, textures, and premium styling.' },
     { title: 'Valakappu Highlights', img: valakapp, category: 'Editing', specs: 'CapCut Pro Transition', software: 'CapCut Pro Editor', desc: 'Event highlight reel utilizing smooth transitions and culturally rich color grades.' },
-    { title: 'Manasa Cinematic Mood', img: manasa2, category: 'Photography', specs: 'Sony A7IV | 70-200mm', software: 'Lightroom CC', desc: 'Outdoor twilight portrait using subtle fill lighting for a dramatic look.' },
-    
-    { title: 'Anagha Evening Glow', img: anagha, category: 'Photography', specs: 'Sony A7IV | 50mm f/1.2', software: 'Lightroom CC', desc: 'Stunning sunset silhouette capture highlighting warm hair light outlines.' },
-    { title: 'Manasa High-Key Studio', img: manasa, category: 'Photography', specs: 'Sony A7R V | 85mm GM', software: 'Photoshop CC', desc: 'Bright editorial studio portraits with extremely sharp textures and details.' },
-    { title: 'Pre-Wed Motion FX', img: preWed, category: 'Editing', specs: 'DaVinci Fusion VFX', software: 'DaVinci Resolve Studio', desc: 'Special effects composting featuring floating particles and light leaks.' },
-    { title: 'Siyara Soft Backlight', img: siyara, category: 'Photography', specs: 'Sony A7IV | 85mm f/1.4', software: 'Lightroom CC', desc: 'Cinematic warm portrait emphasizing soft morning backlight refractions.' }
+    { title: 'Manasa Cinematic Mood', img: manasa2, category: 'Photography', specs: 'Sony A7IV | 70-200mm', software: 'Lightroom CC', desc: 'Outdoor twilight portrait using subtle fill lighting for a dramatic look.' }
   ];
 
   // Dynamic Viewport Configuration based on width (Mobile vs Laptop)
@@ -60,15 +58,15 @@ const Showcase = () => {
     if (width < 768) {
       // Mobile Config
       return {
-        radius: 120,            
-        cardWidth: 150,         
-        cardHeight: 200,
-        marginLeft: -75,
-        marginTop: -100,
+        radius: 240,            
+        cardWidth: 300,         
+        cardHeight: 400,
+        marginLeft: -150,
+        marginTop: -200,
         baseCardScale: 0.2,     
         baseGalleryScale: 0.6,
-        zoomGalleryScale: 5.0,
-        zoomGalleryY: 570,
+        zoomGalleryScale: 4.5,
+        zoomGalleryY: 600,
         sensitivity: 300,
         effectFalloff: 180,
         cardMoveAmount: 25,
@@ -76,14 +74,14 @@ const Showcase = () => {
     } else if (width < 1200) {
       // Tablet Config
       return {
-        radius: 190,
-        cardWidth: 200,
-        cardHeight: 266,
-        marginLeft: -100,
-        marginTop: -133,
+        radius: 380,
+        cardWidth: 400,
+        cardHeight: 532,
+        marginLeft: -200,
+        marginTop: -266,
         baseCardScale: 0.2,     
-        baseGalleryScale: 0.8,
-        zoomGalleryScale: 5.0,
+        baseGalleryScale: 0.7,
+        zoomGalleryScale: 4.5,
         zoomGalleryY: 900,
         sensitivity: 400,
         effectFalloff: 220,
@@ -92,15 +90,15 @@ const Showcase = () => {
     } else {
       // Laptop / Desktop Config
       return {
-        radius: 275,            
-        cardWidth: 225,         
-        cardHeight: 300,
-        marginLeft: -112.5,
-        marginTop: -150,
+        radius: 550,            
+        cardWidth: 450,         
+        cardHeight: 600,
+        marginLeft: -225,
+        marginTop: -300,
         baseCardScale: 0.2,     
-        baseGalleryScale: 1.0,
-        zoomGalleryScale: 5.0,
-        zoomGalleryY: 1300,
+        baseGalleryScale: 0.8,
+        zoomGalleryScale: 4.0,
+        zoomGalleryY: 1100,
         sensitivity: 500,
         effectFalloff: 250,
         cardMoveAmount: 50,
@@ -116,12 +114,12 @@ const Showcase = () => {
     currentX: 0, currentY: 0, currentZ: 0,
   });
 
-  const activeProject = selectedIdx !== null ? collection[selectedIdx % 20] : null;
+  const activeProject = selectedIdx !== null ? collection[selectedIdx % collection.length] : null;
 
   // Initialize circular coordinates
   const initTransformState = () => {
-    transformState.current = Array.from({ length: 20 }, (_, i) => {
-      const angle = (i / 20) * Math.PI * 2;
+    transformState.current = Array.from({ length: collection.length }, (_, i) => {
+      const angle = (i / collection.length) * Math.PI * 2;
       return {
         currentRotation: 0, targetRotation: 0,
         currentX: 0, targetX: 0,
@@ -152,7 +150,7 @@ const Showcase = () => {
     // Set initial sharp circular coordinates exclusively via GSAP to prevent React style clashes!
     cardRefs.current.forEach((card, index) => {
       if (!card) return;
-      const angle = (index / 20) * Math.PI * 2;
+      const angle = (index / collection.length) * Math.PI * 2;
       const x = rConfig.radius * Math.cos(angle);
       const y = rConfig.radius * Math.sin(angle);
       gsap.set(card, {
