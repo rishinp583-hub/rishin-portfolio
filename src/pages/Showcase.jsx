@@ -7,6 +7,10 @@ import anagha from '../assets/anagha.jpg';
 import manasa from '../assets/manasa.jpg';
 import preWed from '../assets/pre wed.jpg';
 import siyara from '../assets/siyara.jpg';
+import bride from '../assets/bride.jpg';
+import fasion from '../assets/fasion.jpg';
+import valakapp from '../assets/valakapp.jpg';
+import manasa2 from '../assets/manasa2.jpg';
 
 const Showcase = () => {
   const galleryRef = useRef(null);
@@ -30,20 +34,20 @@ const Showcase = () => {
     { title: 'Pre-Wed Cinematic Film', img: preWed, category: 'Videography', specs: 'Sony FX3 Cinema | anamorphic 35mm', software: 'DaVinci Resolve Studio', desc: 'Teaser reel capturing warm aesthetics, cinematic speed ramps, and sweeping landscapes.' },
     { title: 'Siyara Outdoor Fashion', img: siyara, category: 'Photography', specs: 'Sony A7IV | 70-200mm f/2.8', software: 'Lightroom & Photoshop', desc: 'High-fashion editorial portraiture showcasing bright skin tones and soft focus background bokeh.' },
     
-    { title: 'Anagha Studio Profile', img: anagha, category: 'Photography', specs: 'Sony A7IV | 85mm f/1.4', software: 'Lightroom CC', desc: 'Raw high-contrast framing focusing on dramatic key lighting and deep shadows.' },
-    { title: 'Manasa Golden Hour Reel', img: manasa, category: 'Videography', specs: 'Sony FX3 | 50mm f/1.2', software: 'DaVinci Resolve', desc: 'Warm cinematic visual short-form video focusing on sunset tones and movement pacing.' },
-    { title: 'Pre-Wed Editorial Cut', img: preWed, category: 'Editing', specs: 'CapCut Studio & DaVinci integration', software: 'DaVinci Resolve Studio', desc: 'Commercial style edit utilizing fast cuts, audio syncs, and cinematic film presets.' },
-    { title: 'Siyara Soft Sunlight', img: siyara, category: 'Photography', specs: 'Sony A7R V | 85mm GM', software: 'Lightroom CC', desc: 'Atmospheric portrait capturing warm lens flare and pastel backdrop tones.' },
+    { title: 'Bridal Elegance', img: bride, category: 'Photography', specs: 'Sony A7IV | 85mm f/1.4', software: 'Lightroom CC', desc: 'Classic bridal portraiture capturing intricate jewelry details and soft skin tones.' },
+    { title: 'Fashion Editorial', img: fasion, category: 'Photography', specs: 'Sony A7R V | 50mm f/1.2', software: 'Photoshop CC', desc: 'Bold fashion framing featuring dynamic poses and studio lighting.' },
+    { title: 'Valakappu Ceremony', img: valakapp, category: 'Videography', specs: 'Sony FX3 | 35mm GM', software: 'DaVinci Resolve', desc: 'Cinematic coverage of traditional ceremonies highlighting vibrant colors and emotions.' },
+    { title: 'Manasa Studio Session', img: manasa2, category: 'Photography', specs: 'Sony A7IV | 85mm GM', software: 'Lightroom CC', desc: 'Creative studio lighting setup showcasing moody contrast and sharp details.' },
     
     { title: 'Anagha Editorial Portrait', img: anagha, category: 'Photography', specs: 'Sony A7IV | 50mm f/1.2', software: 'Lightroom CC', desc: 'Vogue-style portrait session focusing on clean studio backdrop lighting grids.' },
     { title: 'Manasa Evening Motion', img: manasa, category: 'Videography', specs: 'Sony A7SIII | 24-70mm GM', software: 'DaVinci Resolve', desc: 'Slow motion ambient film studying local outdoor spaces under dusk sky.' },
     { title: 'Pre-Wed Highlight Grade', img: preWed, category: 'Editing', specs: 'DaVinci Resolve Color Grade', software: 'DaVinci Resolve', desc: 'Advanced color grading spec highlighting rich green backdrops and warm skin tones.' },
     { title: 'Siyara Golden Gaze', img: siyara, category: 'Photography', specs: 'Sony A7IV | 85mm f/1.4', software: 'Photoshop CC', desc: 'Close-up dynamic gaze portrait focused on sharp contrast and eye reflection details.' },
     
-    { title: 'Anagha Monochrome Shade', img: anagha, category: 'Photography', specs: 'Sony A7IV | 85mm f/1.4', software: 'Photoshop CC', desc: 'Classic black and white studio capture with high-key fill lighting.' },
-    { title: 'Manasa Twilight Ambient', img: manasa, category: 'Videography', specs: 'Sony FX3 | 35mm anamorphic', software: 'DaVinci Resolve', desc: 'Atmospheric videography short studying night colors and street lighting glows.' },
-    { title: 'Pre-Wed Sound Sync', img: preWed, category: 'Editing', specs: 'CapCut Pro Transition', software: 'CapCut Pro Editor', desc: 'Dynamic social media edit focusing on speed-ramped transitions and audio beats.' },
-    { title: 'Siyara Soft Contrast', img: siyara, category: 'Photography', specs: 'Sony A7IV | 70-200mm', software: 'Lightroom CC', desc: 'Minimalist outdoor portrait session using soft winter sky diffusion.' },
+    { title: 'Bridal Close-Up', img: bride, category: 'Photography', specs: 'Sony A7R V | 85mm f/1.4', software: 'Photoshop CC', desc: 'Intimate bridal portrait featuring sharp focus and rich colors.' },
+    { title: 'High-Fashion Motion', img: fasion, category: 'Videography', specs: 'Sony FX3 | 50mm f/1.2', software: 'DaVinci Resolve', desc: 'Editorial video highlighting movement, textures, and premium styling.' },
+    { title: 'Valakappu Highlights', img: valakapp, category: 'Editing', specs: 'CapCut Pro Transition', software: 'CapCut Pro Editor', desc: 'Event highlight reel utilizing smooth transitions and culturally rich color grades.' },
+    { title: 'Manasa Cinematic Mood', img: manasa2, category: 'Photography', specs: 'Sony A7IV | 70-200mm', software: 'Lightroom CC', desc: 'Outdoor twilight portrait using subtle fill lighting for a dramatic look.' },
     
     { title: 'Anagha Evening Glow', img: anagha, category: 'Photography', specs: 'Sony A7IV | 50mm f/1.2', software: 'Lightroom CC', desc: 'Stunning sunset silhouette capture highlighting warm hair light outlines.' },
     { title: 'Manasa High-Key Studio', img: manasa, category: 'Photography', specs: 'Sony A7R V | 85mm GM', software: 'Photoshop CC', desc: 'Bright editorial studio portraits with extremely sharp textures and details.' },
