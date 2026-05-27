@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { Camera, Video, Film, Sparkles, ChevronRight } from 'lucide-react';
+import rishinImg from '../assets/rishin.jpg';
 
 /* ═══════════════════════════════════════════════════════════════════════
    NANO PARTICLE TRACKING ENGINE
@@ -196,6 +197,14 @@ const Home = ({ setActivePage }) => {
         {/* ─ Hero ─────────────────────────────────────────────────────── */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 md:pt-20">
           <div className="max-w-4xl mx-auto text-center space-y-6 flex flex-col items-center justify-center">
+            <motion.div
+              variants={itemVariants}
+              className="relative w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-2 border-cyan-400/50 shadow-[0_0_40px_rgba(6,182,212,0.4)] hover:shadow-[0_0_60px_rgba(6,182,212,0.6)] transition-shadow duration-500"
+            >
+              <div className="absolute inset-0 bg-gradient-to-tr from-cyan-500/20 to-purple-500/20 mix-blend-overlay pointer-events-none" />
+              <img src={rishinImg} alt="Rishinraj P" className="w-full h-full object-cover pointer-events-none select-none" />
+            </motion.div>
+
             <motion.div
               variants={itemVariants}
               className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-mono tracking-widest text-cyber-cyan uppercase backdrop-blur-sm"
